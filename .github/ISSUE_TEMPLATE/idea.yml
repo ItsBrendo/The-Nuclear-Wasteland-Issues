@@ -1,0 +1,25 @@
+name: Share an idea
+description: A quest, item, mod or change you'd like to see.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: about
+    attributes:
+      label: What is it for?
+      options:
+        - The Nuclear Wasteland modpack
+        - Corrosive Rain mod
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would it make the game better?
+      description: For example, what's annoying or missing right now?

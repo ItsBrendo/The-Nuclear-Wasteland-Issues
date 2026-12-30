@@ -1,0 +1,57 @@
+name: Report a bug
+description: Something is broken, crashes or doesn't make sense.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: about
+    attributes:
+      label: What is it about?
+      options:
+        - The Nuclear Wasteland modpack
+        - Corrosive Rain mod
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: The version of the pack or mod, as shown on CurseForge.
+      placeholder: "For example: 1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell us what went wrong and what you expected instead. Screenshots help, and you can drag them in here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen too?
+      placeholder: |
+        1. Craft ...
+        2. Go to ...
+        3. ...
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you playing?
+      options:
+        - Single player
+        - On a server
+        - In a friend's world
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Crash report or log
+      description: Drag in the newest file from the pack's crash-reports folder, or logs/latest.log. Logs can contain your player name and a server's address, so remove anything you don't want public.
+  - type: input
+    id: changes
+    attributes:
+      label: Did you add, remove or update any mods?
+      placeholder: "For example: no, or added Distant Horizons"
